@@ -1,0 +1,144 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.success {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.checkIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.successTitle {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  margin: 0;
+}
+
+.successSub {
+  font-size: 0.9375rem;
+  color: var(--text-dark-secondary);
+  margin: 2px 0 0;
+}
+
+.label {
+  font-size: 0.6875rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-dark-secondary);
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.entries {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.entry {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 16px;
+  background: var(--bg-cream-dark);
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+}
+
+.entryRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.clueContent {
+  font-size: 0.8125rem;
+  color: var(--text-dark-secondary);
+  font-style: italic;
+  margin: 0;
+  padding-left: 40px;
+  line-height: 1.4;
+}
+
+.correct {
+  background: var(--green-bg);
+  border-color: rgba(45, 143, 78, 0.25);
+}
+
+.entryLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.badge {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-cream-dark);
+  border: 1px solid var(--border-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--text-dark-secondary);
+}
+
+.badgeCorrect {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.iconX {
+  color: var(--red);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.iconCheck {
+  color: var(--green);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.movieTitle {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.entryRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.clueLabel {
+  font-size: 0.8125rem;
+  color: var(--text-dark-secondary);
+}
+
+.points {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--green);
+}

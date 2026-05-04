@@ -1,0 +1,47 @@
+.steps {
+  display: flex;
+  gap: 8px;
+}
+
+.step {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 600;
+  background: #fff;
+  color: var(--text-dark-secondary);
+  border: 1px solid var(--border-card);
+  flex: 1;
+  transition: all var(--transition);
+}
+
+.used {
+  background: #1a1a1a;
+  color: #fff;
+  border-color: #1a1a1a;
+}
+
+.current {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-card);
+}
+
+@media (max-width: 480px) {
+  .step {
+    width: 40px;
+    height: 40px;
+    font-size: 0.875rem;
+  }
+}

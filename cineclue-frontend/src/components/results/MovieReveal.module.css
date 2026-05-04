@@ -1,0 +1,68 @@
+.reveal {
+  width: 100%;
+}
+
+.imageFrame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background: #0a0a0a;
+}
+
+.poster {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    160deg,
+    #0a0808 0%,
+    #1a0e0e 20%,
+    #2a1510 35%,
+    #1a1535 50%,
+    #2a1f3d 65%,
+    #1e2a45 80%,
+    #0d0f1a 100%
+  );
+}
+
+.info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 32px 24px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 400;
+  font-style: italic;
+  color: #fff;
+  margin: 0 0 4px;
+}
+
+.meta {
+  font-size: 0.6875rem;
+  letter-spacing: 0.15em;
+  color: rgba(255, 255, 255, 0.5);
+  font-weight: 500;
+}
+
+@media (max-width: 480px) {
+  .info {
+    padding: 24px 16px;
+  }
+
+  .title {
+    font-size: 1.375rem;
+  }
+}

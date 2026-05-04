@@ -1,0 +1,20 @@
+.wrapper {
+  border-top: 2px dashed var(--border-card);
+  padding-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.label {
+  font-size: 0.875rem;
+  color: var(--text-dark-secondary);
+}
+
+.timer {
+  font-family: var(--font-mono);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.05em;
+}

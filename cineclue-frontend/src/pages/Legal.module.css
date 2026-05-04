@@ -1,0 +1,70 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+  flex: 1;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  margin-bottom: 4px;
+}
+
+.updated {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+}
+
+.section {
+  margin-bottom: 32px;
+}
+
+.section h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: var(--text-primary);
+}
+
+.section p {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+.section ul {
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
+
+.section li {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  list-style: disc;
+  margin-bottom: 4px;
+}
+
+.section strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.extLink {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.extLink:hover {
+  color: var(--accent-light);
+}

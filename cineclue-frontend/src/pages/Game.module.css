@@ -1,0 +1,128 @@
+.page {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 24px 80px;
+}
+
+.card {
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  padding: 28px;
+  width: 100%;
+  max-width: 420px;
+  position: relative;
+  box-shadow: var(--shadow-card);
+}
+
+.notch {
+  width: 24px;
+  height: 24px;
+  background: var(--bg-primary);
+  border-radius: 50%;
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.headerLabel {
+  font-size: 0.625rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dark-secondary);
+  font-weight: 600;
+}
+
+.headerTitle {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  margin: 4px 0 0;
+}
+
+.headerRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.potentialScore {
+  text-align: right;
+}
+
+.scoreLabel {
+  font-size: 0.625rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-dark-secondary);
+  display: block;
+}
+
+.scoreValue {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.spacer {
+  height: 16px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 0.9375rem;
+  color: var(--text-dark-secondary);
+}
+
+.error {
+  color: var(--red);
+}
+
+.guessError {
+  font-size: 0.8125rem;
+  color: var(--red);
+  margin-top: 8px;
+}
+
+@media (max-width: 480px) {
+  .main {
+    padding: 24px 16px 60px;
+  }
+
+  .card {
+    padding: 20px 16px;
+  }
+
+  .headerTitle {
+    font-size: 1.05rem;
+  }
+
+  .scoreValue {
+    font-size: 1.25rem;
+  }
+}
