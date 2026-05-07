@@ -116,7 +116,7 @@ export const authRoute = new Elysia({ prefix: "/auth" })
 
     return new Response(null, {
       status: 302,
-      headers: { Location: "http://localhost:5173" },
+      headers: { Location: "https://cinenerd.online" },
     });
   })
   .post(

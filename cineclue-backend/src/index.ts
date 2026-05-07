@@ -4,7 +4,7 @@ import cors from "@elysiajs/cors";
 app
 .use(cors(
   {
-    origin: ['http://localhost:5173' ],
+    origin: ['http://localhost:5173', 'https://cinenerd.online' ],
     credentials: true,
     exposeHeaders: ['Set-Cookie'],
     allowedHeaders: ['Content-Type', 'Authorization']
